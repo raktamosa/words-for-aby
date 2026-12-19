@@ -1,6 +1,6 @@
 const NAME='Aby';const RESET_ID='1';
 const HOME_TZ='Asia/Jakarta',HOME_LABEL='WIB',HOME_PLACE="Udeputi's place";
-const MUSIK='music/until i found you 2.mp3';
+const MUSIK='music/green day.mp3';
 let cleanup=null;const pages={};
 const c=document.getElementById('petals'),x=c.getContext('2d');let W,H;
 const fit=()=>{W=c.width=innerWidth;H=c.height=innerHeight};fit();addEventListener('resize',fit);
